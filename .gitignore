@@ -38,9 +38,14 @@ yarn-error.log*
 
 <<<<<<< HEAD
 # env files
+.env*
 
 =======
 # env files (can opt-in for committing if needed)
+.env*
+.env.local
+.env.development
+.env.production
 >>>>>>> 819815713b1cd457723026a65bb8d5303aa61410
 # vercel
 .vercel
@@ -52,7 +57,3 @@ next-env.d.ts
 =======
 next-env.d.ts
 >>>>>>> 819815713b1cd457723026a65bb8d5303aa61410
-branch_structure.json
-temp_auto_push.bat
-temp_interactive_push.bat
-config.bat
